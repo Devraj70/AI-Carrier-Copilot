@@ -1,0 +1,9 @@
+A > Flask 2
+B Flask 3
+
+with venu
+
+pip install flask sqlalchemy pymysql openai pyPDF2 python-docx
+
+1 - step - setup
+2 - database connection

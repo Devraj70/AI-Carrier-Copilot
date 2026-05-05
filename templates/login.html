@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="auth-container">
+    <div class="auth-card">
+        <h2>Welcome Back </h2>
+        <p class="sub-text">
+            login to access your Account
+        </p>
+
+        <form>method="<POST>
+                <input type="email" name="email" placeholder="Enter your email" required>
+                <input type="password" name="password" placeholder=" enter your password">
+
+                <button type="submit">login</button>
+        </form>
+
+        <div class="auth-link">
+            <a href="#"> Forgot password?</a>
+        </div>
+
+        <p>class="switch-auth">
+            Don't have an Account? <a href="/signup"></a>
+        </p>
+    </div>
+</div>
